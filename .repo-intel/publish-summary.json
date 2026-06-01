@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/zmk-config-wireless-chrysbdis-trackball",
+    "generatedAt":  "2026-06-01T06:13:24.7013820Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  13879,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "0f0c307b79be379e025ff6d4275fe0530c3d5152",
+                     "path":  ".repo-intel/branches/remote-origin/master__0f0c307b79be/repo-map-full.json",
+                     "bytes":  10689
+                 }
+             ]
+}
